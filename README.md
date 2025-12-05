@@ -1,5 +1,12 @@
 # Isaac ROS Common
 
+Adjusted dockerfile by @Alvin0523 for HTX project.
+
+isaac_ros-dev/src/isaac_ros_common/docker/Dockerfile.htx_isaac is the dockerfile for additional dependencies if needed.
+isaac_ros-dev/src/isaac_ros_common/scripts/run_dev.sh is the file that is used to start the docker container.
+
+Refer to robot_ws's README.md for operation guide.
+
 Essential utilities, packages, scripts, and testing infrastructure for Isaac ROS packages.
 
 ## Overview
